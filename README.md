@@ -6,7 +6,7 @@ Im Chat schlägt dir der KI-Assistent Aktionen vor, die du vor der Ausführung b
 [![View on GitHub](https://img.shields.io/badge/View_on-GitHub-181717?logo=github&logoColor=white)](https://github.com/mnnsbstn/nexo)
 [![GitHub Stars](https://img.shields.io/github/stars/mnnsbstn/nexo?style=social&label=Stars)](https://github.com/mnnsbstn/nexo/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/mnnsbstn/nexo?style=social&label=Fork)](https://github.com/mnnsbstn/nexo/forks)
-![Lizenz nicht angegeben](https://img.shields.io/badge/license-not_specified-707780)
+[![MIT-Lizenz](https://img.shields.io/github/license/mnnsbstn/nexo?color=409c51)](LICENSE)
 [![CI](https://github.com/mnnsbstn/nexo/actions/workflows/ci.yml/badge.svg)](https://github.com/mnnsbstn/nexo/actions/workflows/ci.yml)
 
 Der MVP unterstützt Aufgaben, gespeicherte Erinnerungen und nachvollziehbare Freigaben. Die Standardsprache ist Deutsch, die voreingestellte Zeitzone ist `Europe/Berlin`.
@@ -92,3 +92,7 @@ Browser-UI auf Desktop/Mobil: nicht automatisiert in CI; lokal über `npm run de
 **Erste Tests:** [docs/MANUAL_TEST.md](docs/MANUAL_TEST.md) · **Hosting:** [docs/HOSTING.md](docs/HOSTING.md) · **Roadmap (Phase 4):** [docs/ROADMAP.md](docs/ROADMAP.md)
 
 Weitere Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · [docs/NEXT_STEPS.md](docs/NEXT_STEPS.md) · [docs/DECISIONS.md](docs/DECISIONS.md)
+
+## Lizenz
+
+Dieses Projekt steht unter der [MIT-Lizenz](LICENSE). Externe Bibliotheken behalten ihre jeweiligen Lizenzen.
