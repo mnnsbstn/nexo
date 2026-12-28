@@ -1,10 +1,15 @@
 # Nexo
 
+**Nexo hilft dir, deinen Tag zu planen und fällige Aufgaben im Blick zu behalten.**<br>
+Im Chat schlägt dir der KI-Assistent Aktionen vor, die du vor der Ausführung bestätigst. Die Heute-Ansicht zeigt dir, welche Aufgaben zuerst anstehen.
+
+[![View on GitHub](https://img.shields.io/badge/View_on-GitHub-181717?logo=github&logoColor=white)](https://github.com/mnnsbstn/nexo)
+[![GitHub Stars](https://img.shields.io/github/stars/mnnsbstn/nexo?style=social&label=Stars)](https://github.com/mnnsbstn/nexo/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/mnnsbstn/nexo?style=social&label=Fork)](https://github.com/mnnsbstn/nexo/forks)
+![Lizenz nicht angegeben](https://img.shields.io/badge/license-not_specified-707780)
 [![CI](https://github.com/mnnsbstn/nexo/actions/workflows/ci.yml/badge.svg)](https://github.com/mnnsbstn/nexo/actions/workflows/ci.yml)
 
-A personal AI that connects your tasks, information, routines, and priorities in one place.
-
-Persönlicher Assistent (MVP) mit Chat, Heute-Ansicht, Aufgaben, Gedächtnis und nachvollziehbaren Freigaben. Standard: Deutsch, Zeitzone `Europe/Berlin`.
+Der MVP unterstützt Aufgaben, gespeicherte Erinnerungen und nachvollziehbare Freigaben. Die Standardsprache ist Deutsch, die voreingestellte Zeitzone ist `Europe/Berlin`.
 
 ## Voraussetzungen
 
